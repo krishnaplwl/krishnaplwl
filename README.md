@@ -10,7 +10,7 @@
 | **Memyze** | Memory Analysis and Port Management Tool for Devs. | [Repository](https://github.com/justsomerandomdude264/memyze) |
 | **CyberReach** | Cyberpunk-themed infinite platformer with collectibles and effects. | [Play](https://krishnapaliwal.itch.io/cyberreach) |
 | **Echoes of Nexus** | Submission to Gamedev.js Jam 2025. Ranked < 300 in **Innovation/Graphics**. | [Game Repo](https://github.com/Sounagix/gamedevjs-jam-2025) |
-| **ZTF J1239+8347 Non convservative Mass Transfer** | Mapped stability boundary of ZTF J1239+8347 using MESA simulation under non conservative mass transfer | [Code](https://github.com/krishnaplwl/ZTF-J1239-Non-Consv-Mass-Transfer) |
+| **ZTF J1239+8347 Non convservative Mass Transfer** | Mapped stability boundary of ZTF J1239+8347 using MESA simulations under non conservative mass transfer | [Code](https://github.com/krishnaplwl/ZTF-J1239-Non-Consv-Mass-Transfer) |
 
 ## SKILLS
 
